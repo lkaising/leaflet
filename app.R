@@ -108,10 +108,10 @@ side <- sidebar(
   
   radioButtons(
     inputId = "imp",
-    label   = "Export (0) / Import (1)",           
-    choices = c("Export" = 0, "Import" = 1),       
-    selected = 1,                                   
-    inline = TRUE                                   
+    label   = "Import/Export Filter",
+    choices = c("Export" = 0, "Import" = 1, "All" = "all"),
+    selected = "all",
+    inline = TRUE
   ),
   
   pickerInput(
@@ -241,8 +241,10 @@ server <- function(input, output, session) {
     filtered_data <- data
     
     # Filter by import/export
-    filtered_data <- filtered_data %>%
-      filter(Import == as.integer(input$imp)) 
+    if (input$imp != "all") {
+      filtered_data <- filtered_data %>%
+        filter(Import == as.integer(input$imp))
+    } 
     
     # Filter by purpose
     filtered_data <- filtered_data %>% filter(purpose %in% input$purpose)
