@@ -214,8 +214,8 @@ server <- function(input, output, session) {
       purpose_choices <- purpose_choices[!is.na(purpose_choices)]
       updatePickerInput(
         session, "purpose",
-        choices = purpose_choices
-        # no selected argument => starts empty
+        choices = purpose_choices,
+        selected = purpose_choices  # Select all purposes by default
       )
     }
   })
