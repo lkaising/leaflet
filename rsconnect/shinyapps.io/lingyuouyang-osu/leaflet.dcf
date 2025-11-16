@@ -1,0 +1,12 @@
+name: leaflet
+title: leaflet
+username: lingyuouyang-osu
+account: lingyuouyang-osu
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 14661689
+bundleId: 11160217
+url: https://lingyuouyang-osu.shinyapps.io/leaflet/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE

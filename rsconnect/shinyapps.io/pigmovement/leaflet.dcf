@@ -1,0 +1,10 @@
+name: leaflet
+title:
+username: pigmovement
+account: pigmovement
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16059530
+bundleId: 11175115
+url: https://pigmovement.shinyapps.io/leaflet/
+version: 1

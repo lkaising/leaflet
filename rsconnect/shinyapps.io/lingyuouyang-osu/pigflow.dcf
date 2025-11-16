@@ -1,0 +1,12 @@
+name: pigflow
+title: pigflow
+username: lingyuouyang-osu
+account: lingyuouyang-osu
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15058387
+bundleId: 10594621
+url: https://lingyuouyang-osu.shinyapps.io/pigflow/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE

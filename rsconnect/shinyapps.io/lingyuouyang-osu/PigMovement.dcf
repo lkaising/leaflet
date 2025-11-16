@@ -1,0 +1,12 @@
+name: PigMovement
+title: PigMovement
+username: lingyuouyang-osu
+account: lingyuouyang-osu
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15446126
+bundleId: 10904267
+url: https://lingyuouyang-osu.shinyapps.io/PigMovement/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
